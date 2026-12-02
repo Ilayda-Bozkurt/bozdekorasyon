@@ -1,6 +1,6 @@
 /**
  * main.js — Global Olaylar & Scroll Efektleri
- * Bozdekorasyon | Latanwood Çizgisi Interaktivite
+ * Boz Ahşap | Latanwood Çizgisi Interaktivite
  *
  * Modüller:
  *  - StickyHeader   : Scroll ile glassmorphism efekti

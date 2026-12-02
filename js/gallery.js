@@ -1,6 +1,6 @@
 /**
  * gallery.js — Modüler Filtreleme & Lightbox
- * Bozdekorasyon | Latanwood Çizgisi Galeri Mantığı
+ * Boz Ahşap | Latanwood Çizgisi Galeri Mantığı
  *
  * Modüller:
  *  - ProductData    : Ürün veri yapısı (görselleri değiştirmek için buraya bakın)

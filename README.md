@@ -1,6 +1,6 @@
-# Bozdekorasyon 🌳
+# Boz Ahşap 🌳
 
-**El Yapımı Ahşap Mobilya & Özel Tasarım Atölyesi**  
+**El Yapımı Masif Ahşap Mobilya & Özel Tasarım Atölyesi**  
 Latanwood çizgisinde lüks minimalist, production-ready statik web sitesi.
 
 ---
@@ -98,8 +98,8 @@ Görselleri doğrudan ilgili klasöre ekleyin, ardından `js/gallery.js` dosyas�
 - **WhatsApp:** `href="https://wa.me/905XXXXXXXXX"` → kendi numaranızla değiştirin
 - **E-posta:** `href="mailto:info@..."` → kendi e-postanızla değiştirin
 - **Adres:** Atölye adresinizi girin
-- **Instagram:** `@bozdekorasyonn` → Instagram kullanıcı adınızla değiştirin
-- **Canonical URL:** `https://bozdekorasyon.com.tr/` → kendi alan adınızla değiştirin
+- **Instagram:** `@bozahsap` → Instagram kullanıcı adınızla değiştirin
+- **Canonical URL:** `https://bozahsap.com.tr/` → kendi alan adınızla değiştirin
 
 ---
 
@@ -142,4 +142,4 @@ Statik dosya olduğu için herhangi bir hosting hizmetinde çalışır:
 
 ## 📄 Lisans
 
-© 2024 Bozdekorasyon. Tüm hakları saklıdır.
+© 2024 Boz Ahşap. Tüm hakları saklıdır.
